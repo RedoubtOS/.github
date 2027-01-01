@@ -19,6 +19,10 @@ Start with the repository's `README.md` and its contribution guide, if one exist
 
 Fork or clone the relevant repository, create a focused branch, make the change with relevant tests, and open a pull request. Use signed-off commits (`git commit -s`) in accordance with the [Developer Certificate of Origin](https://developercertificate.org/), and follow the repository's review instructions. Do not force-push `main`.
 
+## General contact
+
+- Project contact: [contact@redoubtos.org](mailto:contact@redoubtos.org).
+
 ## Security and Code of Conduct
 
 - Security reports: [security@redoubtos.org](mailto:security@redoubtos.org). Do not post confidential vulnerability reports in public GitHub issues.
